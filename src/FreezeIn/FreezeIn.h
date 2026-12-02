@@ -572,7 +572,10 @@ long double gD_FreezeIn(long double mchi, long double LambdaQCD,
 /*************************************************************************/
 /* Axial-Vector (AV) case: f f -> Aprime -> chi chi                      */
 /*                                                                       */
-/* M2 = 2 ( Achi^2 Vf^2 + 4 Af Achi Vf Vchi + Af^2 Vchi^2 )              */
+/* M2 =   (4/3) (Af^2 Vchi^2 + Achi^2 Vf^2)                              */
+/*      + (8/(3s)) [ Af^2 Vchi^2 (mchi^2 - 2 mf^2)                       */
+/*                 + Achi^2 Vf^2 (mf^2 - 2 mchi^2) ]                     */
+/*      - (32 mf^2 mchi^2/(3 s^2)) (Af^2 Vchi^2 + Achi^2 Vf^2)           */
 /*                                                                       */
 /* Vector couplings (species-dependent):                                 */
 /*   V_lep  = (1/2) gD qH1 [ 1 + 2(-1/2 + 2 sW2)/(1 + tb^2) ]            */
